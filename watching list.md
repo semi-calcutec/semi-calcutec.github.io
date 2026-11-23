@@ -37,6 +37,7 @@ Films I especially loved are marked with an astrisk (*).
 27. [A Quiet Place Part II](https://letterboxd.com/film/a-quiet-place-part-ii/), (2020), by John Krasinski
 28. [A Quiet Place: Day One](https://letterboxd.com/film/a-quiet-place-day-one/) (2024), Michael Sarnoski
 29. [Verity](https://letterboxd.com/film/verity-2026/) (2026), by Michael Showalter
+30. [Sicario](https://letterboxd.com/film/sicario-2015/) (2015), by Denis Villeneuve
 
 ### 2025
 1. [Gladiator](https://letterboxd.com/film/gladiator-2000/) (2000), by Ridley Scott*
