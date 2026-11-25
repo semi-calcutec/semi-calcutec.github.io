@@ -24,6 +24,7 @@ The goal is to read 52 books each year. Books I especially loved are marked with
 13. [The Sense of Style](https://www.goodreads.com/book/show/26803614), by Steven Pinker
 14. [101 Things I Learned in Architecture School](https://www.goodreads.com/en/book/show/1958355.101_Things_I_Learned_in_Architecture_School), by Matthew Frederick
 15. [Roadside Picnic](https://www.goodreads.com/book/show/331256), by Arkady & Boris Strugatsky
+16. [Bauhaus](https://www.goodreads.com/en/book/show/265545.Bauhaus), by Frank Whitford*
 
 ### 2025 
 1. [The Brothers Karamazov](https://www.goodreads.com/book/show/1965594.The_Karamazov_Brothers), by Fyodor Dostoevsky*
