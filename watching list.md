@@ -38,6 +38,8 @@ Films I especially loved are marked with an astrisk (*).
 28. [A Quiet Place: Day One](https://letterboxd.com/film/a-quiet-place-day-one/) (2024), Michael Sarnoski
 29. [Verity](https://letterboxd.com/film/verity-2026/) (2026), by Michael Showalter
 30. [Sicario](https://letterboxd.com/film/sicario-2015/) (2015), by Denis Villeneuve
+31. [Captain America: The First Avenger](https://letterboxd.com/film/captain-america-the-first-avenger/) (2011), by Joe Johnston
+32. [All the Empty Rooms](https://letterboxd.com/film/all-the-empty-rooms/) (2025), by Joshua Seftel
 
 ### 2025
 1. [Gladiator](https://letterboxd.com/film/gladiator-2000/) (2000), by Ridley Scott*
