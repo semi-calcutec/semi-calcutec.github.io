@@ -41,6 +41,7 @@ Films I especially loved are marked with an astrisk (*).
 31. [Captain America: The First Avenger](https://letterboxd.com/film/captain-america-the-first-avenger/) (2011), by Joe Johnston
 32. [All the Empty Rooms](https://letterboxd.com/film/all-the-empty-rooms/) (2025), by Joshua Seftel
 33. [The Hunger Games: Sunrise on the Reaping](https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/) (2026), by Francis Lawrence
+34. [Wildwood](https://letterboxd.com/film/wildwood-2026/) (2026), by Travis Knight
 
 ### 2025
 1. [Gladiator](https://letterboxd.com/film/gladiator-2000/) (2000), by Ridley Scott*
